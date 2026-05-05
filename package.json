@@ -1,0 +1,19 @@
+{
+  "name": "scaler-agent-cli",
+  "version": "1.0.0",
+  "description": "Conversational CLI agent that generates a Scaler-like webpage with HTML, CSS, and JavaScript.",
+  "type": "module",
+  "bin": {
+    "scaler-agent": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "generate": "node src/cli.js --once \"Clone the Scaler Academy website with header, hero section, and footer\"",
+    "demo": "node src/cli.js --offline --once \"Clone the Scaler Academy website with header, hero section, and footer\"",
+    "offline": "node src/cli.js --offline"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
